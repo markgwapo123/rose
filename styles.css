@@ -1,0 +1,790 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+    position: relative;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Love Message Styles */
+.love-message {
+    position: absolute;
+    top: 50px;
+    text-align: center;
+    z-index: 100;
+    animation: fadeInGlow 3s ease-in-out;
+}
+
+.title {
+    font-size: 3rem;
+    color: #fff;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+    margin-bottom: 10px;
+    animation: pulse 2s infinite;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: #ffb6c1;
+    text-shadow: 0 0 10px rgba(255, 182, 193, 0.6);
+}
+
+/* Santan Garden */
+.santan-garden {
+    position: absolute;
+    top: 200px;
+    left: 50px;
+    width: calc(100% - 100px);
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+.santan {
+    position: relative;
+    animation: santanGrow 4s ease-out;
+}
+
+.santan-1 {
+    animation-delay: 0.5s;
+}
+
+.santan-3 {
+    animation-delay: 1.5s;
+}
+
+.santan-4 {
+    animation-delay: 2s;
+}
+
+.santan-5 {
+    animation-delay: 2.5s;
+}
+
+/* Santan Color Variations */
+.santan.orange .small-flower {
+    background: radial-gradient(circle, #ff6b35 0%, #f7931e  50%, #ff4500 100%);
+}
+
+.santan.red .small-flower {
+    background: radial-gradient(circle, #dc143c 0%, #b22222  50%, #8b0000 100%);
+}
+
+.santan.yellow .small-flower {
+    background: radial-gradient(circle, #ffd700 0%, #ffb347  50%, #ffa500 100%);
+}
+
+.santan.pink .small-flower {
+    background: radial-gradient(circle, #ff69b4 0%, #ff1493  50%, #db7093 100%);
+}
+
+.santan.white .small-flower {
+    background: radial-gradient(circle, #ffffff 0%, #f0f8ff  50%, #e6e6fa 100%);
+}
+
+/* Santan Stem */
+.santan .stem {
+    width: 8px;
+    height: 180px;
+    background: linear-gradient(to bottom, #228b22, #006400);
+    margin: 0 auto;
+    border-radius: 4px;
+    position: relative;
+}
+
+/* Santan Leaves */
+.santan .leaves {
+    position: absolute;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.santan .leaf {
+    position: absolute;
+    width: 35px;
+    height: 20px;
+    background: linear-gradient(45deg, #32cd32, #228b22);
+    border-radius: 50% 10% 50% 10%;
+    animation: leafRustle 3s infinite;
+}
+
+.santan .leaf-1 {
+    left: -25px;
+    top: -10px;
+    transform: rotate(-45deg);
+}
+
+.santan .leaf-2 {
+    right: -25px;
+    top: 0px;
+    transform: rotate(45deg);
+    animation-delay: 0.5s;
+}
+
+.santan .leaf-3 {
+    left: -15px;
+    top: 20px;
+    transform: rotate(-30deg);
+    animation-delay: 1s;
+}
+
+/* Santan Flower Cluster */
+.flower-cluster {
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 80px;
+    animation: clusterBloom 3s ease-out;
+}
+
+.small-flower {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: radial-gradient(circle, #ff6b35 0%, #f7931e  50%, #ff4500 100%);
+    border-radius: 50% 10% 50% 10%;
+    animation: santanFlowerPulse 2s ease-in-out infinite;
+}
+
+/* Position small flowers in cluster formation */
+.sf-1 {
+    top: 20px;
+    left: 35px;
+    animation-delay: 0.1s;
+}
+
+.sf-2 {
+    top: 15px;
+    left: 45px;
+    animation-delay: 0.2s;
+}
+
+.sf-3 {
+    top: 25px;
+    left: 50px;
+    animation-delay: 0.3s;
+}
+
+.sf-4 {
+    top: 35px;
+    left: 45px;
+    animation-delay: 0.4s;
+}
+
+.sf-5 {
+    top: 40px;
+    left: 35px;
+    animation-delay: 0.5s;
+}
+
+.sf-6 {
+    top: 35px;
+    left: 25px;
+    animation-delay: 0.6s;
+}
+
+.sf-7 {
+    top: 25px;
+    left: 20px;
+    animation-delay: 0.7s;
+}
+
+.sf-8 {
+    top: 15px;
+    left: 25px;
+    animation-delay: 0.8s;
+}
+
+/* Rose Garden */
+.rose-garden {
+    position: absolute;
+    bottom: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+.rose {
+    position: relative;
+    animation: roseGrow 4s ease-out;
+}
+
+.rose-1 {
+    animation-delay: 0.5s;
+}
+
+.rose-2 {
+    animation-delay: 1s;
+}
+
+.rose-3 {
+    animation-delay: 1.5s;
+}
+
+.rose-4 {
+    animation-delay: 2s;
+}
+
+.rose-5 {
+    animation-delay: 2.5s;
+}
+
+/* Rose Color Variations */
+.red-rose .petal {
+    background: radial-gradient(ellipse at center, #dc143c 0%, #b22222 70%);
+}
+
+.pink-rose .petal {
+    background: radial-gradient(ellipse at center, #ff69b4 0%, #db7093 70%);
+}
+
+.white-rose .petal {
+    background: radial-gradient(ellipse at center, #ffffff 0%, #f0f8ff 70%);
+}
+
+.purple-rose .petal {
+    background: radial-gradient(ellipse at center, #9370db 0%, #663399 70%);
+}
+
+.peach-rose .petal {
+    background: radial-gradient(ellipse at center, #ffb6c1 0%, #ffa07a 70%);
+}
+
+/* Rose Stem */
+.stem {
+    width: 6px;
+    height: 150px;
+    background: linear-gradient(to bottom, #228b22, #006400);
+    margin: 0 auto;
+    border-radius: 3px;
+    position: relative;
+}
+
+/* Rose Leaves */
+.leaves {
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.leaf {
+    position: absolute;
+    width: 20px;
+    height: 12px;
+    background: #32cd32;
+    border-radius: 0 100% 0 100%;
+    animation: leafRustle 3s infinite;
+}
+
+.leaf-1 {
+    left: -15px;
+    transform: rotate(-30deg);
+}
+
+.leaf-2 {
+    right: -15px;
+    transform: rotate(30deg);
+    animation-delay: 0.5s;
+}
+
+/* Rose Flower */
+.flower {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 60px;
+    animation: bloom 3s ease-out;
+}
+
+.petal {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: radial-gradient(ellipse at center, #ff69b4 0%, #dc143c 70%);
+    border-radius: 50% 0 50% 0;
+    transform-origin: bottom right;
+}
+
+.petal-1 {
+    top: 5px;
+    left: 17px;
+    transform: rotate(0deg);
+    animation: petalBreathe 4s infinite;
+}
+
+.petal-2 {
+    top: 12px;
+    left: 30px;
+    transform: rotate(72deg);
+    animation: petalBreathe 4s infinite 0.2s;
+}
+
+.petal-3 {
+    top: 30px;
+    left: 25px;
+    transform: rotate(144deg);
+    animation: petalBreathe 4s infinite 0.4s;
+}
+
+.petal-4 {
+    top: 30px;
+    left: 8px;
+    transform: rotate(216deg);
+    animation: petalBreathe 4s infinite 0.6s;
+}
+
+.petal-5 {
+    top: 12px;
+    left: 3px;
+    transform: rotate(288deg);
+    animation: petalBreathe 4s infinite 0.8s;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 15px;
+    height: 15px;
+    background: radial-gradient(circle, #ffd700, #ffb347);
+    border-radius: 50%;
+    animation: centerGlow 2s infinite;
+}
+
+/* Falling Petals */
+.falling-petals {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.petal-fall {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50% 0 50% 0;
+    animation: fall 8s linear infinite;
+}
+
+.petal-fall-1, .petal-fall-3, .petal-fall-5, .petal-fall-7 { 
+    background: radial-gradient(ellipse, #ff69b4, #dc143c);
+}
+
+.petal-fall-2, .petal-fall-4, .petal-fall-6, .petal-fall-8 { 
+    background: radial-gradient(ellipse, #ff6b35, #f7931e);
+    border-radius: 50% 10% 50% 10%;
+}
+
+.petal-fall-9, .petal-fall-11 { 
+    background: radial-gradient(ellipse, #ffffff, #f0f8ff);
+    border-radius: 50% 0 50% 0;
+}
+
+.petal-fall-10, .petal-fall-12 { 
+    background: radial-gradient(ellipse, #9370db, #663399);
+    border-radius: 50% 10% 50% 10%;
+}
+
+.petal-fall-1 { left: 10%; animation-delay: 0s; }
+.petal-fall-2 { left: 20%; animation-delay: 1s; }
+.petal-fall-3 { left: 30%; animation-delay: 2s; }
+.petal-fall-4 { left: 40%; animation-delay: 3s; }
+.petal-fall-5 { left: 60%; animation-delay: 1.5s; }
+.petal-fall-6 { left: 70%; animation-delay: 2.5s; }
+.petal-fall-7 { left: 80%; animation-delay: 0.5s; }
+.petal-fall-8 { left: 90%; animation-delay: 3.5s; }
+.petal-fall-9 { left: 15%; animation-delay: 4s; }
+.petal-fall-10 { left: 35%; animation-delay: 4.5s; }
+.petal-fall-11 { left: 65%; animation-delay: 5s; }
+.petal-fall-12 { left: 85%; animation-delay: 5.5s; }
+
+/* Hearts Animation */
+.hearts-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.heart {
+    position: absolute;
+    font-size: 2rem;
+    animation: heartFloat 6s ease-in-out infinite;
+}
+
+.heart-1 { left: 15%; top: 70%; animation-delay: 0s; }
+.heart-2 { left: 75%; top: 60%; animation-delay: 1s; }
+.heart-3 { left: 45%; top: 80%; animation-delay: 2s; }
+.heart-4 { left: 85%; top: 40%; animation-delay: 3s; }
+.heart-5 { left: 25%; top: 30%; animation-delay: 4s; }
+
+/* Floating Love Messages */
+.love-messages {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.floating-message {
+    position: absolute;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+    animation: messageFloat 8s ease-in-out infinite;
+}
+
+.msg-1 { left: 20%; top: 40%; animation-delay: 0s; }
+.msg-2 { left: 70%; top: 50%; animation-delay: 2s; }
+.msg-3 { left: 50%; top: 30%; animation-delay: 4s; }
+.msg-4 { left: 30%; top: 60%; animation-delay: 6s; }
+.msg-5 { left: 80%; top: 70%; animation-delay: 8s; }
+
+/* Butterflies */
+.butterflies {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.butterfly {
+    position: absolute;
+    font-size: 2rem;
+    animation: butterflyFly 10s ease-in-out infinite;
+}
+
+.butterfly-1 { left: 10%; top: 20%; animation-delay: 0s; }
+.butterfly-2 { left: 60%; top: 25%; animation-delay: 3s; }
+.butterfly-3 { left: 30%; top: 70%; animation-delay: 6s; }
+.butterfly-4 { left: 80%; top: 60%; animation-delay: 9s; }
+
+/* Kiss Effects */
+.kiss-effects {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.kiss {
+    position: absolute;
+    font-size: 1.5rem;
+    animation: kissFloat 4s ease-in-out infinite;
+}
+
+.kiss-1 { left: 25%; top: 35%; animation-delay: 0s; }
+.kiss-2 { left: 65%; top: 45%; animation-delay: 2s; }
+.kiss-3 { left: 45%; top: 65%; animation-delay: 4s; }
+
+/* Sparkles */
+.sparkles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.sparkle {
+    position: absolute;
+    font-size: 1.5rem;
+    animation: sparkleAnimation 3s ease-in-out infinite;
+}
+
+.sparkle-1 { left: 20%; top: 25%; animation-delay: 0s; }
+.sparkle-2 { left: 80%; top: 20%; animation-delay: 0.5s; }
+.sparkle-3 { left: 60%; top: 35%; animation-delay: 1s; }
+.sparkle-4 { left: 30%; top: 50%; animation-delay: 1.5s; }
+.sparkle-5 { left: 70%; top: 75%; animation-delay: 2s; }
+.sparkle-6 { left: 10%; top: 80%; animation-delay: 2.5s; }
+
+/* Snow Effect */
+.snow {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.snowflake {
+    position: absolute;
+    font-size: 1.2rem;
+    animation: snowFall 10s linear infinite;
+    opacity: 0.8;
+}
+
+.snowflake:nth-child(1) { left: 10%; animation-delay: 0s; }
+.snowflake:nth-child(2) { left: 30%; animation-delay: 2s; }
+.snowflake:nth-child(3) { left: 50%; animation-delay: 4s; }
+.snowflake:nth-child(4) { left: 70%; animation-delay: 6s; }
+.snowflake:nth-child(5) { left: 90%; animation-delay: 8s; }
+
+/* Animations */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes fadeInGlow {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+    }
+    50% {
+        transform: scale(1.05);
+        text-shadow: 0 0 30px rgba(255, 255, 255, 1);
+    }
+}
+
+@keyframes santanGrow {
+    0% {
+        transform: scaleY(0);
+        opacity: 0;
+    }
+    100% {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
+
+@keyframes clusterBloom {
+    0% {
+        transform: translateX(-50%) scale(0);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(-50%) scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes santanFlowerPulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 5px rgba(255, 107, 53, 0.5);
+    }
+    50% {
+        transform: scale(1.2);
+        box-shadow: 0 0 15px rgba(255, 107, 53, 0.8);
+    }
+}
+
+@keyframes roseGrow {
+    0% {
+        transform: scaleY(0);
+        opacity: 0;
+    }
+    100% {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
+
+@keyframes bloom {
+    0% {
+        transform: translateX(-50%) scale(0) rotate(0deg);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(-50%) scale(1) rotate(360deg);
+        opacity: 1;
+    }
+}
+
+@keyframes petalBreathe {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes centerGlow {
+    0%, 100% {
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(255, 215, 0, 1);
+    }
+}
+
+@keyframes leafRustle {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(5deg);
+    }
+    75% {
+        transform: rotate(-5deg);
+    }
+}
+
+@keyframes fall {
+    0% {
+        top: -20px;
+        transform: rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        top: 100vh;
+        transform: rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes messageFloat {
+    0%, 100% {
+        transform: translateY(0px) scale(0.8);
+        opacity: 0.6;
+    }
+    25% {
+        transform: translateY(-20px) scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: translateY(-10px) scale(1.1);
+        opacity: 0.9;
+    }
+    75% {
+        transform: translateY(-30px) scale(0.9);
+        opacity: 0.8;
+    }
+}
+
+@keyframes butterflyFly {
+    0% {
+        transform: translateX(0px) translateY(0px) rotate(0deg);
+    }
+    25% {
+        transform: translateX(100px) translateY(-50px) rotate(10deg);
+    }
+    50% {
+        transform: translateX(200px) translateY(-20px) rotate(-5deg);
+    }
+    75% {
+        transform: translateX(150px) translateY(-80px) rotate(15deg);
+    }
+    100% {
+        transform: translateX(0px) translateY(0px) rotate(0deg);
+    }
+}
+
+@keyframes kissFloat {
+    0%, 100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 0.7;
+    }
+    50% {
+        transform: scale(1.3) rotate(10deg);
+        opacity: 1;
+    }
+}
+
+@keyframes heartFloat {
+    0%, 100% {
+        transform: translateY(0px) scale(1);
+        opacity: 0.7;
+    }
+    50% {
+        transform: translateY(-30px) scale(1.2);
+        opacity: 1;
+    }
+}
+
+@keyframes sparkleAnimation {
+    0%, 100% {
+        transform: scale(0) rotate(0deg);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1) rotate(180deg);
+        opacity: 1;
+    }
+}
+
+@keyframes snowFall {
+    0% {
+        top: -20px;
+        transform: translateX(0px) rotate(0deg);
+    }
+    100% {
+        top: 100vh;
+        transform: translateX(100px) rotate(360deg);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .santan-garden {
+        left: 20px;
+        width: calc(100% - 40px);
+    }
+    
+    .santan {
+        transform: scale(0.8);
+    }
+    
+    .rose {
+        transform: scale(0.8);
+    }
+}
